@@ -147,6 +147,45 @@ export const projects = [
     inProgress: false,
   },
   {
+    id: 'church-ux',
+    title: 'Local Church Website',
+    description:
+      'Structured clear information hierarchy and community access for a local church website — organising schedules, outreach, fellowships, media, and contact into scannable sections.',
+    tech: [
+      'Information Hierarchy',
+      'Scannable Layouts',
+      'Mobile-Friendly Structure',
+      'UX/UI Design',
+      'Front-End Build',
+    ],
+    image: '/images/project-church.svg',
+    liveUrl: 'https://www.antiochchurch.org.au/',
+    repoUrl: '#',
+    caseStudyPath: '/ux-ui/local-church',
+    track: 'ux-ui',
+    featured: true,
+    inProgress: false,
+  },
+  {
+    id: 'ouhh-ux',
+    title: 'OUHH DATS NICE Redesign',
+    description:
+      'Redesigned an e-commerce storefront around brand story and customer journey — pairing playful storytelling with clear product and delivery touchpoints.',
+    tech: [
+      'E-Commerce UX',
+      'Brand Storytelling',
+      'Custom Front-End',
+      'Shopify Styling',
+    ],
+    image: '/images/project-portfolio.svg',
+    liveUrl: 'https://ouhhdatsnice.com',
+    repoUrl: '#',
+    caseStudyPath: '/ux-ui/ouhh-dats-nice',
+    track: 'ux-ui',
+    featured: true,
+    inProgress: false,
+  },
+  {
     id: 'emotion-diary',
     title: 'Emotion Diary App',
     description:
@@ -166,16 +205,41 @@ export const projects = [
     hidden: true,
   },
   {
-    id: 'tipps-dev',
-    title: 'TIPPS Platform (Live Test Site & Front-End)',
+    id: 'joyful-church',
+    title: 'Joyful Church (Melbourne)',
     description:
-      'Built responsive, live test sites to validate usability and guarantee strict WCAG 2.1 AA compliance. Overcame Oracle B2C legacy framework constraints via scoped CSS isolation and custom keyboard focus management.',
+      'Community church website with clear information structure and responsive layout. Case study write-up coming soon.',
+    tech: ['HTML/CSS', 'Responsive Design', 'Netlify'],
+    image: '/images/project-church.svg',
+    liveUrl: 'https://joyful-church-melb.netlify.app/',
+    repoUrl: '#',
+    track: 'web-dev',
+    featured: true,
+    inProgress: false,
+  },
+  {
+    id: 'ouhh-dev',
+    title: 'Ouhh Dats Nice',
+    description:
+      'E-commerce storefront for a Melbourne finger lime bitters brand. Case study write-up coming soon.',
+    tech: ['Shopify', 'Front-End', 'E-Commerce'],
+    image: '/images/project-portfolio.svg',
+    liveUrl: 'https://ouhhdatsnice.com/',
+    repoUrl: '#',
+    track: 'web-dev',
+    featured: true,
+    inProgress: false,
+  },
+  {
+    id: 'tipps-dev',
+    title: 'TIPPS Platform',
+    description:
+      'Built responsive, live test sites to validate usability and guarantee strict WCAG 2.1 AA compliance within Oracle B2C constraints.',
     tech: [
       'Oracle B2C Service',
       'PHP / HTML5',
       'CSS3 (Flexbox)',
       'WCAG 2.1 AA',
-      'Keyboard Focus Management',
     ],
     image: '/images/tipps/tipps-after.png',
     liveUrl: '#',
@@ -187,7 +251,7 @@ export const projects = [
   },
   {
     id: 'my-wedding',
-    title: 'Haram & Jana Wedding Website',
+    title: 'Haram & Jenna Wedding Website',
     description:
       'Full-lifecycle design and deployment of an interactive online wedding invitation. Customized UI layouts, subtle CSS interactions, and cross-device responsiveness.',
     tech: [
@@ -206,7 +270,7 @@ export const projects = [
   },
   {
     id: 'antioch-church',
-    title: 'Brisbane Antioch Church Web Platform',
+    title: 'Antioch Church Brisbane',
     description:
       'Re-architected a responsive community web application. Optimized information architecture and integrated dynamic filtering features to boost digital engagement.',
     tech: [
@@ -280,8 +344,7 @@ export const tools = [
 
 export const footerLinks = [
   { label: 'Home', to: '/' },
-  { label: 'UX/UI Track', to: '/ux-ui' },
-  { label: 'Web Dev Track', to: '/web-dev' },
+  { label: 'Work', to: '/#work' },
   { label: 'Contact', to: '/contact' },
   { label: 'Themes', to: '/themes' },
 ];

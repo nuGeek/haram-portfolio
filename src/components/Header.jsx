@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { navLinks, portfolioTracks, profile } from '../utils/data';
+import { navLinks, profile } from '../utils/data';
 import SocialLinks from './SocialLinks';
 
 export default function Header({ onNavigate }) {
@@ -67,17 +67,6 @@ export default function Header({ onNavigate }) {
                 >
                   {label}
                 </a>
-              </li>
-            ))}
-            {portfolioTracks.map((track) => (
-              <li key={track.id}>
-                <Link
-                  to={track.path}
-                  onClick={closeMenu}
-                  className="block min-h-[44px] rounded-lg px-3 py-3 text-sm font-bold uppercase tracking-widest text-slate-light transition-colors hover:text-green"
-                >
-                  {track.shortLabel}
-                </Link>
               </li>
             ))}
             <li>

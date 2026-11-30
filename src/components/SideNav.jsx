@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { navLinks } from '../utils/data';
 
 export default function SideNav({ activeId, onNavigate }) {
@@ -26,18 +25,20 @@ export default function SideNav({ activeId, onNavigate }) {
               </a>
               {hash === 'work' && (
                 <div className="ml-[calc(4rem+1rem)] mt-2 flex flex-col gap-1.5">
-                  <Link
-                    to="/ux-ui"
-                    className="text-[11px] font-medium text-slate transition-colors hover:text-green"
+                  <button
+                    type="button"
+                    onClick={() => onNavigate('work')}
+                    className="text-left text-[11px] font-medium text-slate transition-colors hover:text-green"
                   >
                     UX/UI Design Portfolio
-                  </Link>
-                  <Link
-                    to="/web-dev"
-                    className="text-[11px] font-medium text-slate transition-colors hover:text-green"
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onNavigate('work')}
+                    className="text-left text-[11px] font-medium text-slate transition-colors hover:text-green"
                   >
                     Web Dev Portfolio
-                  </Link>
+                  </button>
                 </div>
               )}
             </li>
